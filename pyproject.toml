@@ -1,0 +1,8 @@
+[project]
+name = "platoskey"
+version = "0.1.0"
+description = "Helper function suite for comparing model hidden states"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.16",
+]
