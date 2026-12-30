@@ -5,4 +5,5 @@ description = "Helper function suite for comparing model hidden states"
 requires-python = ">=3.12"
 dependencies = [
     "torch>=2.16",
+    "transformers>=5.27.1",
 ]
